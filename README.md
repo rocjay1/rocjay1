@@ -1,23 +1,23 @@
 ## What I'm working on
 
-Mostly tooling around AI coding agents, plus the infrastructure they run on. The code is private for now; this is a summary.
+Mostly tooling around AI coding agents, plus the infrastructure they run on. The code is private for now; this is a summary. Project descriptions sync daily from each repo.
 
 ### Agents and tooling
 
-- **copilot-config**: A GitHub Copilot CLI plugin with a command guard, a lint hook and a few skills. A skill is added only if Copilot does worse without it in a side-by-side test. *(Python)*
-- **copilot-harness**: Drives interactive Copilot CLI sessions headlessly, so a config can be tested end to end without a person at the keyboard. *(Python)*
-- **claude-config**: One source of instructions for Claude across apps and machines, plus the coding standards my repos share. *(Python)*
+- **copilot-config**: <!-- desc:copilot-config -->GitHub Copilot CLI plugin: a command guard, a lint hook and skills for Jira tickets, worktree handoffs and Terraform IAM policies.<!-- /desc --> *(Python)*
+- **copilot-harness**: <!-- desc:copilot-harness -->Drive interactive GitHub Copilot CLI sessions headlessly, to test the config end to end.<!-- /desc --> *(Python)*
+- **claude-config**: <!-- desc:claude-config -->Instructions for Claude on every surface, and the coding standards shared across my repos.<!-- /desc --> *(Python)*
 
 ### MCP servers
 
-- **garmin-connect-mcp**: Gives Claude my running data for coaching and analysis, with opt-in workout scheduling. Unofficial. *(Python)*
+- **garmin-connect-mcp**: <!-- desc:garmin-connect-mcp -->Local MCP server giving Claude Garmin Connect run data, with opt-in workout scheduling.<!-- /desc --> *(Python)*
 
 ### Infrastructure
 
-- **homelab-config**: Ansible and Terraform for small home Linux machines that run agent sessions, MCP servers and CI runners, with backups and monitoring. *(Ansible, Terraform)*
-- **mac-config**: Reproducible macOS setup with a weekly drift check. *(Shell, Ansible)*
+- **homelab-config**: <!-- desc:homelab-config -->Ansible and Terraform for the home nodes: base setup, backups, monitoring, CI runners and Claude Code config.<!-- /desc --> *(Ansible, Terraform)*
+- **mac-config**: <!-- desc:mac-config -->Personal macOS machine setup.<!-- /desc --> *(Shell, Ansible)*
 
 ### Learning
 
-- **tiny-llm**: A minimal GPT-style language model in PyTorch, small enough to train on a Raspberry Pi. *(Python)*
-- **ai-platform-lab**: Prototypes for an AI platform: Terraform, Copilot skills and test fixtures.
+- **tiny-llm**: <!-- desc:tiny-llm -->A minimal GPT-style language model in PyTorch, built to be scaled up.<!-- /desc --> *(Python)*
+- **ai-platform-lab**: <!-- desc:ai-platform-lab -->Personal AI platform prototypes: Terraform, Copilot skills, test fixtures.<!-- /desc -->
