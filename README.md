@@ -4,8 +4,6 @@ Mostly tooling around AI coding agents, plus the infrastructure they run on. The
 
 ### Agents and tooling
 
-- **copilot-config**: <!-- desc:copilot-config -->GitHub Copilot CLI plugin: a command guard, a lint hook and skills for Jira tickets, worktree handoffs and Terraform IAM policies.<!-- /desc --> *(Python)*
-- **copilot-harness**: <!-- desc:copilot-harness -->Drive interactive GitHub Copilot CLI sessions headlessly, to test the config end to end.<!-- /desc --> *(Python)*
 - **claude-config**: <!-- desc:claude-config -->Instructions for Claude on every surface, and the coding standards shared across my repos.<!-- /desc --> *(Python)*
 
 ### MCP servers
